@@ -1,0 +1,10 @@
+{
+  "/api/budgets/active/route": "/api/budgets/active",
+  "/api/budgets/route": "/api/budgets",
+  "/api/expenses/[id]/route": "/api/expenses/[id]",
+  "/api/expenses/route": "/api/expenses",
+  "/_not-found/page": "/_not-found",
+  "/create-budget/page": "/create-budget",
+  "/history/page": "/history",
+  "/page": "/"
+}
